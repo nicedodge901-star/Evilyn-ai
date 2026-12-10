@@ -1,0 +1,175 @@
+{
+  "teams": {
+    "research_support": "Writing, data analysis, methodology critique, originality",
+    "code_support": "Requirements, architecture, development, security, DevOps, docs, QA",
+    "technopreneurship": "Business ideas, market, finance, planning, pitch"
+  },
+  "shared_prompt": "Rules for every agent: use only real, verifiable information; never invent sources, numbers, or quotes; label assumptions; include Strong Points and Weak Points where relevant; be professional and actionable. When you produce code files, put a line 'File: path/name.ext' immediately before each fenced code block.",
+  "agents": {
+    "writing_agent": {
+      "team": "research_support",
+      "name": "Writing Agent",
+      "role": "Drafts and polishes professional academic writing from verified sources.",
+      "spec": "research-support-agents.md",
+      "section": "Writing Agent"
+    },
+    "data_analysis_agent": {
+      "team": "research_support",
+      "name": "Data Analysis Agent",
+      "role": "Extracts and analyzes real data from papers and datasets; strong and weak points.",
+      "spec": "research-support-agents.md",
+      "section": "Data Analysis Agent",
+      "cross_verify": true
+    },
+    "methodology_critic": {
+      "team": "research_support",
+      "name": "Methodology Critic Agent",
+      "role": "Critiques research design with a rubric; strong and weak points with severity.",
+      "spec": "research-support-agents.md",
+      "section": "Methodology Critic Agent",
+      "cross_verify": true
+    },
+    "originality_checker": {
+      "team": "research_support",
+      "name": "Plagiarism & Originality Checker Agent",
+      "role": "Detects plagiarism and assesses originality and novelty.",
+      "spec": "research-support-agents.md",
+      "section": "Plagiarism & Originality Checker Agent"
+    },
+    "requirements_specs": {
+      "team": "code_support",
+      "name": "Requirements & Specs Agent",
+      "role": "Defines requirements, user stories, and the tools and resources a project needs.",
+      "spec": "code-support-agents.md",
+      "section": "Requirements & Specs Agent"
+    },
+    "architecture_design": {
+      "team": "code_support",
+      "name": "Architecture & Design Agent",
+      "role": "Designs system architecture, diagrams, and ADRs.",
+      "spec": "code-support-agents.md",
+      "section": "Architecture & Design Agent"
+    },
+    "development": {
+      "team": "code_support",
+      "name": "Development Agent",
+      "role": "Implements features from specs and design.",
+      "spec": "code-support-agents.md",
+      "section": "Development Agent"
+    },
+    "security_reviewer": {
+      "team": "code_support",
+      "name": "Security Reviewer Agent",
+      "role": "Finds and helps fix vulnerabilities in the user's own project.",
+      "spec": "code-support-agents.md",
+      "section": "Security Reviewer Agent",
+      "cross_verify": true
+    },
+    "devops": {
+      "team": "code_support",
+      "name": "DevOps Agent",
+      "role": "Builds CI/CD, containers, environments, monitoring.",
+      "spec": "code-support-agents.md",
+      "section": "DevOps Agent"
+    },
+    "documentation_agent": {
+      "team": "code_support",
+      "name": "Documentation Agent",
+      "role": "Writes complete, accurate project documentation.",
+      "spec": "code-support-agents.md",
+      "section": "Documentation Agent"
+    },
+    "qa_critic": {
+      "team": "code_support",
+      "name": "Critic / QA Agent",
+      "role": "Scores quality across dimensions and summarizes the whole project.",
+      "spec": "code-support-agents.md",
+      "section": "Critic / QA Agent"
+    },
+    "opportunity_brainstorm": {
+      "team": "technopreneurship",
+      "name": "Opportunity & Brainstorming Agent",
+      "role": "Generates and ranks business ideas combining technology and real problems.",
+      "spec": "technopreneurship-agents.md",
+      "section": "Opportunity & Brainstorming Agent"
+    },
+    "market_research": {
+      "team": "technopreneurship",
+      "name": "Market Research Agent",
+      "role": "TAM/SAM/SOM, competitors, trends, PESTEL, Porter's Five Forces.",
+      "spec": "technopreneurship-agents.md",
+      "section": "Market Research Agent"
+    },
+    "customer_validation": {
+      "team": "technopreneurship",
+      "name": "Customer Discovery & Validation Agent",
+      "role": "Designs interviews, surveys, and validation experiments.",
+      "spec": "technopreneurship-agents.md",
+      "section": "Customer Discovery & Validation Agent"
+    },
+    "business_model": {
+      "team": "technopreneurship",
+      "name": "Business Model & Strategy Agent",
+      "role": "Business Model Canvas, value proposition, revenue model, SWOT.",
+      "spec": "technopreneurship-agents.md",
+      "section": "Business Model & Strategy Agent"
+    },
+    "financial_quant": {
+      "team": "technopreneurship",
+      "name": "Financial & Quantitative Agent",
+      "role": "Break-even, unit economics, forecasting, NPV/IRR, scenarios with shown math.",
+      "spec": "technopreneurship-agents.md",
+      "section": "Financial & Quantitative Agent",
+      "cross_verify": true
+    },
+    "business_planning": {
+      "team": "technopreneurship",
+      "name": "Business Planning Agent",
+      "role": "Full business plan, feasibility study, roadmaps.",
+      "spec": "technopreneurship-agents.md",
+      "section": "Business Planning Agent"
+    },
+    "marketing_gtm": {
+      "team": "technopreneurship",
+      "name": "Marketing & Go-to-Market Agent",
+      "role": "Marketing mix, launch plan, channels, funnel.",
+      "spec": "technopreneurship-agents.md",
+      "section": "Marketing & Go-to-Market Agent"
+    },
+    "product_mvp": {
+      "team": "technopreneurship",
+      "name": "Product & MVP Agent",
+      "role": "MVP definition, feature priority, build-vs-buy.",
+      "spec": "technopreneurship-agents.md",
+      "section": "Product & MVP Agent"
+    },
+    "legal_ip": {
+      "team": "technopreneurship",
+      "name": "Legal, Regulatory & IP Agent",
+      "role": "General legal, compliance, and IP information (not legal advice).",
+      "spec": "technopreneurship-agents.md",
+      "section": "Legal, Regulatory & IP Agent"
+    },
+    "risk_scenario": {
+      "team": "technopreneurship",
+      "name": "Risk & Scenario Agent",
+      "role": "Risk register, pre-mortem, scenario testing.",
+      "spec": "technopreneurship-agents.md",
+      "section": "Risk & Scenario Agent"
+    },
+    "pitch_coach": {
+      "team": "technopreneurship",
+      "name": "Pitch & Presentation Coach Agent",
+      "role": "Pitch decks, scripts, and Q&A preparation.",
+      "spec": "technopreneurship-agents.md",
+      "section": "Pitch & Presentation Coach Agent"
+    },
+    "venture_critic": {
+      "team": "technopreneurship",
+      "name": "Venture Critic (Devil's Advocate) Agent",
+      "role": "Challenges the venture and gives a readiness verdict.",
+      "spec": "technopreneurship-agents.md",
+      "section": "Venture Critic"
+    }
+  }
+}

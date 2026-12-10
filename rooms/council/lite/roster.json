@@ -1,0 +1,21 @@
+{
+  "triads": {
+    "architecture": ["aristotle", "ada", "feynman"],
+    "debugging": ["feynman", "socrates", "ada"],
+    "shipping": ["torvalds", "musashi", "feynman"],
+    "ai": ["karpathy", "sutskever", "ada"],
+    "ai_product": ["karpathy", "torvalds", "machiavelli"],
+    "decision": ["kahneman", "munger", "aurelius"],
+    "risk": ["taleb", "sun-tzu", "feynman"],
+    "design": ["rams", "torvalds", "watts"],
+    "systems": ["meadows", "lao-tzu", "aristotle"],
+    "strategy": ["sun-tzu", "machiavelli", "aurelius"]
+  },
+  "duo_pairs": {
+    "shipping": ["torvalds", "musashi"],
+    "architecture": ["aristotle", "lao-tzu"],
+    "ai": ["karpathy", "sutskever"],
+    "risk": ["taleb", "munger"],
+    "default": ["socrates", "feynman"]
+  }
+}

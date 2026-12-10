@@ -1,0 +1,33 @@
+# --- secrets and personal data: never commit these ---
+.env
+.env.*
+!.env.example
+secrets/
+memory/*
+!memory/.gitkeep
+workspace/*
+!workspace/.gitkeep
+
+# --- large or third-party model files (voice conversion models etc.) ---
+voices/
+*.pth
+*.index
+*.onnx
+*.safetensors
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+venv-*/
+env/
+*.egg-info/
+.pytest_cache/
+
+# --- editors, OS, logs ---
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
