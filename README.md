@@ -1,5 +1,9 @@
 # E.V.I.L.Y.N
 
+<p align="center">
+  <img src="docs/banner.png" alt="E.V.I.L.Y.N: a local voice and text assistant on free-tier models" width="100%">
+</p>
+
 A local voice and text assistant that runs on **free-tier model APIs** and is built around one idea: spend as little quota as possible. A failover router moves every request to the next live model when one hits a limit, decisions and research are done with a small fixed number of calls, and code (not the model) counts votes and writes citations.
 
 ![Evilyn workstation UI (sample content)](docs/screenshot.png)
@@ -87,3 +91,7 @@ GitHub Actions runs the offline suite on Python 3.10 to 3.13.
 The offline and browser suites pass. Real-provider behaviour (rate limits, model names, image input, speech, Google tools) depends on your keys and has no automated coverage; use the live diagnostics above. A long document is sampled in up to ten sections rather than read in full. Scanned PDFs have no text layer and need OCR, which is not included. Council modes `duo` and `triad` are described in `rooms/council/lite/council.md` but not built.
 
 This project is not affiliated with Google, Groq, Cloudflare, NVIDIA, Z-AI, OpenAlex, arXiv, Crossref or Tavily.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
